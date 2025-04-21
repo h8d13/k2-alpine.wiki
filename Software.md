@@ -26,7 +26,7 @@ Then simply uses flatpak commands such as
 Flatpak will give you pretty bad performance for games. It made more as something for GUI apps to run in isolation.
 
 ----
-# GPUs
+# GPU Drivers
 
 [mesa-dri-gallium](https://pkgs.alpinelinux.org/packages?name=mesa-dri-gallium&branch=edge&repo=&arch=x86_64&maintainer=)
 
