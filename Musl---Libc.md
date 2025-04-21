@@ -1,0 +1,10 @@
+# The simple solution
+
+Well since I wanted an Alpine base for how clean and simple it is to configure, on top of rc that is great to configure... 
+It also comes with limitations. That is some software that is outright not available. And Nvidia support totally gone (but fuck them). 
+
+So the simple solution was to create a Dual boot with Arch to run libc and Nvidia stuff. 
+
+Hence the creation of the `bobw` module in utils.
+
+This will let me build a kind of double OS. 
