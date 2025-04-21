@@ -24,3 +24,16 @@ nmcli device wifi connect "SSID" password "password"
 ```
 
 > Note ethernet cables should just work out of the box
+
+
+----
+
+# GRUB
+
+Once you are happy with your Arch install. You can update Alpine to give you a friendly choice. 
+I've made a script so you don't have to do too much but change `sdΣx`
+
+[Script](https://github.com/h8d13/k2-alpine/blob/master/utils/bobw/probe.sh)
+
+![image](https://github.com/user-attachments/assets/742ede76-a68c-41c2-abc4-29919237d8a4)
+
