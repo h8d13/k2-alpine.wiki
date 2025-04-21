@@ -22,7 +22,6 @@ Connect to the internet `ip link` to see devices.
 nmcli device wifi list                      
 nmcli device wifi connect "SSID" password "password"  
 ```
-
 > Note ethernet cables should just work out of the box
 
 
@@ -33,7 +32,16 @@ nmcli device wifi connect "SSID" password "password"
 Once you are happy with your Arch install. You can update Alpine to give you a friendly choice. 
 I've made a script so you don't have to do too much but change `sdΣx`
 
-[Script](https://github.com/h8d13/k2-alpine/blob/master/utils/bobw/probe.sh)
+[Script Here](https://github.com/h8d13/k2-alpine/blob/master/utils/bobw/probe.sh)
 
 ![image](https://github.com/user-attachments/assets/742ede76-a68c-41c2-abc4-29919237d8a4)
 
+---
+
+# Chroot
+
+The idea is that from Alpine you can quickly also make configuration changes to your Arch install. 
+
+![image](https://github.com/user-attachments/assets/217c1ba5-0ef5-46f9-b5ee-aa8090fafa27)
+
+[Script Here](https://github.com/h8d13/k2-alpine/blob/master/utils/bobw/arch-chroot.sh)
