@@ -1,9 +1,13 @@
 # Using Flatpak
 > Flatpak is a software utility tool that uses bubblewrap to isolate apps from your host system. 
+> Do not use root shells as that would be counter-productive.
+As a user Konsole (not root) do the following:
+You can open a user shell by right clicking new tab.
+
+![image](https://github.com/user-attachments/assets/a386499d-5e63-4b64-b12a-2d27422bb4c1)
+
 
 You can find thousands of apps [Flathub](https://flathub.com) 
-
-As a user Konsole (not root) do the following:
 
 `doas apk add flatpak`
 
