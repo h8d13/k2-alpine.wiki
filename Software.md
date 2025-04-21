@@ -3,10 +3,6 @@
 Do not use root shells as that would be counter-productive.
 As a user Konsole (not root) do the following:
 
-You can open a user shell by right clicking new tab and select `Built-in`.
-
-![image](https://github.com/user-attachments/assets/a386499d-5e63-4b64-b12a-2d27422bb4c1)
-
 Find thousands of apps [Flathub](https://flathub.org) 
 
 `$ doas apk add flatpak`
