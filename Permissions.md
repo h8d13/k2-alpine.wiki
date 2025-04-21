@@ -1,6 +1,7 @@
 # Using `doas`
 
 You can use the default `adduser` for specific services. 
+> This is useful for example if you want to give it just access to specific commands/rights. 
 
 Altho I've already set this up in such a way that you should already have a user from the get-go for your Desktop Env. 
 > ⚠️ The script just exits if you didn't create one. 
