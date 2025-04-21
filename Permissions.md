@@ -6,7 +6,6 @@ Altho I've already set this up in such a way that you should already have a user
 > ⚠️ The script just exits if you didn't create one. 
 
 Here are the most important things to look-out for when playing around with profiles:
-`/etc/passwd` for shells
 `/etc/doas.d/doas.conf` for full permissions
 
 ```
@@ -15,7 +14,12 @@ adduser joe wheel
 su -l joe # -l is login shell, and as joe
 ```
 
+---
+# Passwords
+
+`/etc/passwd` for shells
+You can also edit the file manually with editor of choice. 
+
 `passwd joe`
 Then enter you password 2x to change it. 
 
-You can also edit the file manually with editor of choice. 
