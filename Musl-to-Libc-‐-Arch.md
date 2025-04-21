@@ -45,3 +45,7 @@ The idea is that from Alpine you can quickly also make configuration changes to 
 ![image](https://github.com/user-attachments/assets/217c1ba5-0ef5-46f9-b5ee-aa8090fafa27)
 
 [Script Here](https://github.com/h8d13/k2-alpine/blob/master/utils/bobw/arch-chroot.sh)
+
+
+Possibilities here become kind of endless you could update your system or do whatever you need. Then type `exit`.
+
