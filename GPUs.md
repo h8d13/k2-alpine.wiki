@@ -1,0 +1,20 @@
+# 3D Graphics
+
+## Intro
+```
+$ doas apk add pciutils
+$ lspci | grep "3D"
+```
+This should return your graphics card. 
+
+## AMD
+
+[Mesa-dri-gallium](https://pkgs.alpinelinux.org/packages?name=mesa-dri-gallium&branch=edge&repo=&arch=x86_64&maintainer=)
+
+For necessary Mesa drivers.
+
+## Nvidia
+
+For Nvidia it will be abit of a struggle (or straight up impossible, support dropped as of December 2024 for Musl). 
+
+But we have included the Arch module in utils/bobw
