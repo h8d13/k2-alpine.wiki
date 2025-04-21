@@ -5,6 +5,6 @@ It also comes with limitations. That is some software that is outright not avail
 
 So the simple solution was to create a Dual boot with Arch to run libc and Nvidia stuff. 
 
-Hence the creation of the `bobw` module in utils.
+Hence the creation of the `bobw` module in utils. [Click me](https://github.com/h8d13/k2-alpine/tree/master/utils/bobw)
 
 This will let me build a kind of double OS. 
