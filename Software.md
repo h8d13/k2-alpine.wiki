@@ -22,19 +22,5 @@ Then simply uses flatpak commands such as
 Flatpak will give you pretty bad performance for games. It made more as something for GUI apps to run in isolation.
 
 ----
-# GPU Drivers
 
-[mesa-dri-gallium](https://pkgs.alpinelinux.org/packages?name=mesa-dri-gallium&branch=edge&repo=&arch=x86_64&maintainer=)
-
-For necessary Mesa drivers.
-```
-$ doas apk add pciutils
-$ lspci | grep "3D"
-```
-
-This should return your graphics card. 
-
-For Nvidia it will be abit of a struggle (or straight up impossible, support dropped as of December 2024 for Musl). 
-
-Now if you're on amd, well let's have some fun.
 
