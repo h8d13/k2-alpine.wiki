@@ -1,0 +1,21 @@
+# Using `doas`
+
+You can use the default `adduser` for specific services. 
+
+Altho I've already set this up in such a way that you should already have a user from the get-go for your Desktop Env. 
+> ⚠️ The script just exits if you didn't create one. 
+
+Here are the most important things to look-out for when playing around with profiles:
+`/etc/passwd` for shells
+`/etc/doas.d/doas.conf` for full permissions
+
+```
+echo 'permit :wheel' > /etc/doas.d/doas.conf 
+adduser joe wheel 
+su -l joe # -l is login shell, and as joe
+```
+
+`passwd joe`
+Then enter you password 2x to change it. 
+
+You can also edit the file manually with editor of choice. 
