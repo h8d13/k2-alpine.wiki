@@ -1,0 +1,39 @@
+# Using Flatpak
+> Flatpak is a software utility tool that uses bubblewrap to isolate apps from your host system. 
+
+You can find thousands of apps [Flathub](https://flathub.com) 
+
+As a user Konsole (not root) do the following:
+
+`doas apk add flatpak`
+
+Then add the main Flathub repo. 
+
+`doas flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo`
+
+Then simply uses flatpak commands such as 
+
+`doas flatpak search minecraft`
+
+`doas flatpak install com.mojang.Minecraft`
+
+`doas flatpak run com.mojang`
+
+
+Flatpak will give you pretty bad performance for games. It made more as something for GUI apps 
+
+
+
+----
+
+[mesa-dri-gallium](https://pkgs.alpinelinux.org/packages?name=mesa-dri-gallium&branch=edge&repo=&arch=x86_64&maintainer=): necessary Mesa drivers.
+
+does apk add pciutils
+lspci | grep "3D"
+
+This should return your graphics card. 
+
+For Nvidia it will be abit of a struggle (or straight up impossible, support dropped as of December 2024 for Musl). 
+
+Now if you're on amd, well let's have some fun.
+
