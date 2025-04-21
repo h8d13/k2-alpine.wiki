@@ -24,7 +24,6 @@ nmcli device wifi connect "SSID" password "password"
 ```
 > Note ethernet cables should just work out of the box
 
-
 ----
 
 ## GRUB
@@ -55,11 +54,13 @@ To understand grub:
 `/etc/grub.d/` and `/etc/default/grub`
 The former is for your custom entries, and defaults for settings ⚙️ 
 
+Again options are kind of endless here you could have 5 different OSes for all I care. 
+
 ---
 
 ## Chroot
 
-The idea is that from Alpine you can quickly also make configuration changes to your Arch install. 
+The idea is that from Alpine you can quickly also make configuration changes to your Arch install (and the other way around). 
 
 ![image](https://github.com/user-attachments/assets/217c1ba5-0ef5-46f9-b5ee-aa8090fafa27)
 
