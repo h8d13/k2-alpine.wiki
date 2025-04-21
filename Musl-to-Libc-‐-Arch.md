@@ -8,3 +8,19 @@ So the simple solution was to create a Dual boot with Arch to run libc and Nvidi
 Hence the creation of the `bobw` module in utils. [Click me](https://github.com/h8d13/k2-alpine/tree/master/utils/bobw)
 
 This will let me build a kind of double OS. 
+
+----
+
+Some things I cannot configure:
+
+# Bridging the gap
+
+There are some configurations I just can't do for people :D 
+Connect to the internet `ip link` to see devices. 
+
+```
+nmcli device wifi list                      
+nmcli device wifi connect "SSID" password "password"  
+```
+
+> Note ethernet cables should just work out of the box
