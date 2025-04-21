@@ -13,7 +13,7 @@ This will let me build a kind of double OS.
 
 Some things I cannot configure:
 
-# Bridging the gap
+## Bridging the gap
 
 There are some configurations I just can't do for people :D 
 Connect to the internet `ip link` to see devices. 
@@ -27,7 +27,7 @@ nmcli device wifi connect "SSID" password "password"
 
 ----
 
-# GRUB
+## GRUB
 
 Once you are happy with your Arch install. You can update Alpine to give you a friendly choice. 
 I've made a script so you don't have to do too much but change `sdΣx`
@@ -38,14 +38,13 @@ I've made a script so you don't have to do too much but change `sdΣx`
 
 ---
 
-# Chroot
+## Chroot
 
 The idea is that from Alpine you can quickly also make configuration changes to your Arch install. 
 
 ![image](https://github.com/user-attachments/assets/217c1ba5-0ef5-46f9-b5ee-aa8090fafa27)
 
 [Script Here](https://github.com/h8d13/k2-alpine/blob/master/utils/bobw/arch-chroot.sh)
-
 
 Possibilities here become kind of endless you could update your system or do whatever you need. Then type `exit`.
 
