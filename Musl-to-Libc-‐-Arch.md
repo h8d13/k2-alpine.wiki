@@ -34,6 +34,20 @@ I've made a script so you don't have to do too much but change `sdΣx`
 
 [Script Here](https://github.com/h8d13/k2-alpine/blob/master/utils/bobw/probe.sh)
 
+
+Example entry: /etc/grub.d/40_custom
+```
+menuentry "Arch Linux" {
+    insmod part_msdos
+    insmod ext2
+    set root=(hd1,1)
+    linux /$KERNEL_BASENAME root=/dev/sdb3 rw rootfstype=ext4
+    initrd /$INITRD_BASENAME
+}
+```
+> Grub is not just slightly confusing, it's very confusing so `root` is acutally looking for `boot` folder. Also `hd1` is because it starts from 0.
+Other than that, you can simply point to any Initrd and Vmlinuz and it will boot 👍 
+
 ![image](https://github.com/user-attachments/assets/742ede76-a68c-41c2-abc4-29919237d8a4)
 
 ---
