@@ -25,3 +25,11 @@ You can also edit the file manually with editor of choice.
 `passwd joe`
 Then enter you password 2x to change it. 
 
+---
+# Shells
+
+You can open a user shell by right clicking new tab and select `Built-in`.
+
+![image](https://github.com/user-attachments/assets/a386499d-5e63-4b64-b12a-2d27422bb4c1)
+
+You can also type `zsh` for a better experience 👍 
