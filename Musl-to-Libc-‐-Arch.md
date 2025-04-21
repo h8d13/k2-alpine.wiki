@@ -50,6 +50,11 @@ Other than that, you can simply point to any Initrd and Vmlinuz and it will boot
 
 ![image](https://github.com/user-attachments/assets/742ede76-a68c-41c2-abc4-29919237d8a4)
 
+
+To understand grub: 
+`/etc/grub.d/` and `/etc/default/grub`
+The former is for your custom entries, and defaults for settings ⚙️ 
+
 ---
 
 ## Chroot
