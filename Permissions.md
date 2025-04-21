@@ -7,6 +7,7 @@ Altho I've already set this up in such a way that you should already have a user
 > ⚠️ The script just exits if you didn't create one. 
 
 Here are the most important things to look-out for when playing around with profiles:
+
 `/etc/doas.d/doas.conf` for full permissions
 
 ```
