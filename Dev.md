@@ -25,3 +25,4 @@ In some 200mb you can create a kind of self-hosted github.
 Podman can work directly with docker images you will only have to create a symlink with the docker socket. 
 
 More information can be found about this subject on the [Chimera-Linux-Wiki](https://chimera-linux.org/docs/configuration/containers)
+> They have great documentation that applies to a lot of what is here too (apk & musl) 
