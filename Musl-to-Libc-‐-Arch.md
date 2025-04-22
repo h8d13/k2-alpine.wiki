@@ -1,4 +1,4 @@
-# The simple solution
+# The (simple) solution
 
 Well since I wanted an Alpine base for how clean and simple it is to configure, on top of rc that is great to configure... 
 It also comes with limitations. That is some software that is outright not available. And Nvidia support totally gone (but fuck them). 
