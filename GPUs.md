@@ -7,12 +7,6 @@ $ lspci | grep "3D"
 ```
 This should return your graphics card. 
 
-## AMD
-
-[Mesa-dri-gallium](https://pkgs.alpinelinux.org/packages?name=mesa-dri-gallium&branch=edge&repo=&arch=x86_64&maintainer=)
-
-For necessary Mesa drivers.
-
 ## Nvidia
 
 For Nvidia it will be abit of a struggle (or straight up impossible, support dropped as of December 2024 for Musl). 
@@ -31,11 +25,6 @@ I like to do this with minecraft so that you can use f3 menu to see FPS and GPU 
 
 You will need a mojang account. 
 
-## Steam 
-
-Add to launch command `prime-run %command%` 
-Or it will not use the nvidia GPU. 
-
 Worse yet if you have a Intel Integrated Graphics Card too, then you'll need to do more things.
 
 First would be to force x11. 
@@ -43,3 +32,15 @@ First would be to force x11.
 For xorg see: [ArchXorg](https://wiki.archlinux.org/title/Xorg) 
 
 To cehck if you did this right you can `echo $XDG_SESSION_TYPE`
+
+
+## AMD
+
+[Mesa-dri-gallium](https://pkgs.alpinelinux.org/packages?name=mesa-dri-gallium&branch=edge&repo=&arch=x86_64&maintainer=)
+
+For necessary Mesa drivers.
+
+## Steam 
+
+Add to launch command `prime-run %command%` 
+Or it will not use the nvidia GPU. 
