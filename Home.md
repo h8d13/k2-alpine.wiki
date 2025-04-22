@@ -8,9 +8,11 @@ Find different information here in the menu on the right.
 
 Some things that will save you time:
 
-Something KDE frozen ? `killall plasmashell && kstart5 plasmashell`
+**Something KDE frozen?** (Surely not your fault.) 
 
 Can also always go to a serial console `Ctrl alt f2 (or any fx)` 
+
+`killall plasmashell && kstart5 plasmashell`
 
 Then use something like `systemctl start sddm (or stop)` or the rc equivalent `rc-service start sddm` (stop, restart)
 
