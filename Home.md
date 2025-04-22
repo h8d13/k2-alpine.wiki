@@ -12,5 +12,7 @@ Something KDE frozen ? `killall plasmashell && kstart5 plasmashell`
 
 Can also always go to a serial console `Ctrl alt f2 (or any fx)` 
 
-Then use something like `systemctl start sddm (or stop)`.
+Then use something like `systemctl start sddm (or stop)` or the rc equivalent `rc-service start sddm` (stop, restart)
+
+I've included aliases for all of these commands inside of the Alpine install. 
 
