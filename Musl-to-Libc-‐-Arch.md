@@ -53,7 +53,10 @@ Other than that, you can simply point to any Initrd and Vmlinuz and it will boot
 To understand grub: 
 `/etc/grub.d/` and `/etc/default/grub`
 The former is for your custom entries, and defaults for settings ⚙️ 
-
+```
+grub-install --target=i386-pc /dev/sdX   # (no partition number!)
+grub-mkconfig -o /boot/grub/grub.cfg
+```
 Again options are kind of endless here you could have 5 different OSes for all I care. 
 
 ---
