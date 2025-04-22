@@ -35,6 +35,8 @@ To cehck if you did this right you can `echo $XDG_SESSION_TYPE`
 
 The game under wayland might feel smooth for a bit but then will start burning :fire: 
 
+I bet you can't wait to throw that card out the window.
+
 ## AMD
 
 [Mesa-dri-gallium](https://pkgs.alpinelinux.org/packages?name=mesa-dri-gallium&branch=edge&repo=&arch=x86_64&maintainer=)
