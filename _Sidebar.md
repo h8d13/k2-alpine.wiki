@@ -1,3 +1,3 @@
 # K2-OS
 
-With ❤️ ARCHIPINE
+WITH ❤️ ARCHIPINE
