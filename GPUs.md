@@ -42,3 +42,4 @@ First would be to force x11.
 
 For xorg see: [ArchXorg](https://wiki.archlinux.org/title/Xorg) 
 
+To cehck if you did this right you can `echo $XDG_SESSION_TYPE`
