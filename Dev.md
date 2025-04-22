@@ -18,6 +18,8 @@ And I was pretty wrong.
 
 [Lighttpd Server Python](https://github.com/h8d13/Lighttpd-Steroids) 
 
+In some 200mb you can create a kind of self-hosted github.
+
 # Podman 
 
 Podman can work directly with docker images you will only have to create a symlink with the docker socket. 
