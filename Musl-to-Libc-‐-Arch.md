@@ -68,3 +68,17 @@ The idea is that from Alpine you can quickly also make configuration changes to 
 
 Possibilities here become kind of endless you could update your system or do whatever you need. Then type `exit`.
 
+---
+
+## Pacman Confs
+
+`/etc/pacman.conf`
+
+Then go to mirrors and uncomment both lines:
+
+![image](https://github.com/user-attachments/assets/9ec7a0b4-3c0b-4395-b3b3-77b1920bbdb9)
+
+[LinuxGenieGuide](https://linuxgenie.net/download-install-steam-arch-linux/) 
+
+
+
