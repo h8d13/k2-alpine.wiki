@@ -36,5 +36,7 @@ You can also type `zsh` for a better experience 👍
 
 # Using `sudo` on Arch
 
-It's pretty much 100% the same on Arch but will be sudo and sudoers file. 
+It's pretty much 100% the same on Arch but will be sudo and /etc/sudoers file.
+
+But I've taken the liberty of doing that for you. You will need to change pw yourself using `passwd root` and `passwd joe`
 
