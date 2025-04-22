@@ -16,10 +16,17 @@ For necessary Mesa drivers.
 ## Nvidia
 
 For Nvidia it will be abit of a struggle (or straight up impossible, support dropped as of December 2024 for Musl). 
+
 But we have included the Arch module in utils/bobw [More info here](https://github.com/h8d13/k2-alpine/wiki/Musl-to-Libc-%E2%80%90-Arch)
 
-`pacman -S nvidia nvidia-settings`
+`pacman -S nvidia nvidia-settings lib32-nvidia-utils nvidia-prime mesa lib32-mesa`
 Reboot. Then `nvidia-smi` to check. 
-lib32-nvidia-utils nvidia-prime mesa lib32-mesa
 
 Then you will need to `prime-run x`
+
+
+I like to do this with minecraft so that you can use f3 menu to see FPS and GPU being used. 
+
+`pacman -S prismlauncher`
+
+You will need a mojang account. 
