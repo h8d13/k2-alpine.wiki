@@ -17,3 +17,9 @@ In this second case I use a UEFI compatible board so I use rufus as so:
 Disable secure boot. 
 
 Also make sure you keep the drive activated but last in boot order (to overwrite it). 
+
+Turn off the device, then plug in the USB, then turn it back on. This triggers a probe internally. 
+
+![image](https://github.com/user-attachments/assets/2018e3d3-274c-4fed-ace6-e43c35cb210d)
+
+As you can see here the mode defaulted to RST again which just won't work. 
