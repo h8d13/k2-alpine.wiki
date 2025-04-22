@@ -47,3 +47,11 @@ For necessary Mesa drivers.
 
 Add to launch command `prime-run %command%` 
 Or it will not use the nvidia GPU. 
+
+Also if steam itself is crashing on repeat use `stream --reset`
+
+In your steam settings > Downloads:
+
+Shader pre-caching / Allow background
+
+Or it will take years to launch games.
