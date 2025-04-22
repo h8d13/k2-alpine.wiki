@@ -18,3 +18,8 @@ And I was pretty wrong.
 
 [Lighttpd Server Python](https://github.com/h8d13/Lighttpd-Steroids) 
 
+# Podman 
+
+Podman can work directly with docker images you will only have to create a symlink with the docker socket. 
+
+More information can be found about this subject on the [Chimera-Linux-Wiki](https://chimera-linux.org/docs/configuration/containers)
