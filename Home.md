@@ -1,5 +1,9 @@
 # Welcome to the k2-alpine wiki!
 
-`Ctrl + Click` to open in new tabs 👑 
+`Ctrl + Click` to open in new tabs here in the wiki 👑 
 
 Find different information here in the menu on the right. 
+
+Some things that will save you time:
+
+Something KDE frozen ? `killall plasmashell && kstart5 plasmashell`
