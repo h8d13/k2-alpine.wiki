@@ -20,3 +20,6 @@ But we have included the Arch module in utils/bobw [More info here](https://gith
 
 `pacman -S nvidia nvidia-settings`
 Reboot. Then `nvidia-smi` to check. 
+lib32-nvidia-utils nvidia-prime mesa lib32-mesa
+
+Then you will need to `prime-run x`
