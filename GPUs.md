@@ -40,5 +40,5 @@ Worse yet if you have a Intel Integrated Graphics Card too, then you'll need to 
 
 First would be to force x11. 
 
-
+For xorg see: [ArchXorg](https://wiki.archlinux.org/title/Xorg) 
 
