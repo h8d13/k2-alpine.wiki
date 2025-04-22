@@ -10,7 +10,7 @@ Some things that will save you time:
 
 **Something KDE frozen?** (Surely not your fault.) 
 
-Can also always go to a serial console `Ctrl alt f2 (or any fx)` 
+Can also always go to a serial console `Ctrl alt f2 (or any fx)`  or `chvt 1` in Konsole works too. 
 
 Then use something like `rc-service start sddm (or stop, restart)` or the systemd equiv `systemctl start sddm (or stop)` 
 
