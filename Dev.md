@@ -13,5 +13,8 @@ What will be import tho is learning about Dockerfile and Docker-compose.
 
 This way you will be running a mini-alpine inside your alpine DE 🔏
 
+A little inception but, at first I thought alpine was all about sparing MBs at the cost of not being able to do more. 
+And I was pretty wrong. 
+
 [Lighttpd Server Python](https://github.com/h8d13/Lighttpd-Steroids) 
 
