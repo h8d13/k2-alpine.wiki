@@ -18,3 +18,5 @@ For necessary Mesa drivers.
 For Nvidia it will be abit of a struggle (or straight up impossible, support dropped as of December 2024 for Musl). 
 But we have included the Arch module in utils/bobw [More info here](https://github.com/h8d13/k2-alpine/wiki/Musl-to-Libc-%E2%80%90-Arch)
 
+`pacman -S nvidia nvidia-settings`
+Reboot. Then `nvidia-smi` to check. 
