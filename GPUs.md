@@ -18,32 +18,7 @@ Reboot. Then `nvidia-smi` to check.
 
 Then you will need to `prime-run x`
 
-
-I like to do this with minecraft so that you can use f3 menu to see FPS and GPU being used. 
-
-`pacman -S prismlauncher`
-
-You will need a mojang account. 
-
-Worse yet if you have a Intel Integrated Graphics Card too, then you'll need to do more things.
-
-First would be to force x11. 
-
-For xorg see: [ArchXorg](https://wiki.archlinux.org/title/Xorg) 
-
-To cehck if you did this right you can `echo $XDG_SESSION_TYPE`
-
-The game under wayland might feel smooth for a bit but then will start burning :fire: 
-
-I bet you can't wait to throw that card out the window and go red team. :red_circle: 
-
-## AMD
-
-[Mesa-dri-gallium](https://pkgs.alpinelinux.org/packages?name=mesa-dri-gallium&branch=edge&repo=&arch=x86_64&maintainer=)
-
-For necessary Mesa drivers.
-
-## Steam 
+### Steam 
 
 Add to launch command `prime-run %command%` 
 Or it will not use the nvidia GPU. 
@@ -55,3 +30,28 @@ In your steam settings > Downloads:
 Shader pre-caching / Allow background
 
 Or it will take years to launch games.
+
+### Minecraft 
+
+I also like to do this with minecraft so that you can use f3 menu to see FPS and GPU being used. 
+
+`pacman -S prismlauncher`
+
+You will need a mojang account. 
+
+Worse yet if you have a Intel Integrated Graphics Card too, then you'll need to do more things.
+
+First would be to force x11. 
+
+For xorg see: [ArchXorg](https://wiki.archlinux.org/title/Xorg) 
+
+To check if you did this right you can `echo $XDG_SESSION_TYPE`
+
+The game under wayland might feel smooth for a bit but then will start burning :fire: I bet you can't wait to throw that card out the window and go red team. :red_circle: 
+
+## AMD
+
+[Mesa-dri-gallium](https://pkgs.alpinelinux.org/packages?name=mesa-dri-gallium&branch=edge&repo=&arch=x86_64&maintainer=)
+
+For necessary Mesa drivers, you will need some more installs details soon.
+
