@@ -1,6 +1,6 @@
 # Welcome to the k2-alpine wiki!
 
-> A double OS Alpine base for Dev/Entertainment and Arch for the rest. 
+> A double OS Alpine base for Dev and Arch for the rest. 
 
 `Ctrl + Click` to open in new tabs here in the wiki 👑 
 
@@ -12,9 +12,9 @@ Some things that will save you time:
 
 Can also always go to a serial console `Ctrl alt f2 (or any fx)` 
 
-`killall plasmashell && kstart5 plasmashell`
+Then use something like `rc-service start sddm (or stop, restart)` or the systemd equiv `systemctl start sddm (or stop)` 
 
-Then use something like `systemctl start sddm (or stop)` or the rc equivalent `rc-service start sddm (or stop, restart)`
+I've included aliases for all of these commands inside of the Alpine install for quicker usage.
 
-I've included aliases for all of these commands inside of the Alpine install. 
+You can find your alias file in `/home/$user/.config` add one and then source it `. /home/$user/.config`
 
