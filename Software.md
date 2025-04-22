@@ -1,23 +1,21 @@
 # Using Flatpak
 > Flatpak is a software utility tool that uses bubblewrap to isolate apps from your host system. 
-Do not use root shells as that would be counter-productive.
-As a user Konsole (not root) do the following:
 
 Find thousands of apps [Flathub](https://flathub.org) 
 
-`$ doas apk add flatpak`
+`$ apk add flatpak`
 
 Then add the main Flathub repo. 
 
-`$ doas flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo`
+`$ flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo`
 
 Then simply uses flatpak commands such as 
 
-`$ doas flatpak search minecraft`
+`$ flatpak search minecraft`
 
-`$ doas flatpak install com.mojang.Minecraft`
+`$ flatpak install com.mojang.Minecraft`
 
-`$ doas flatpak run com.mojang.Minecraft`
+`$ flatpak run com.mojang.Minecraft`
 
 Flatpak will give you pretty bad performance for games. It made more as something for GUI apps to run in isolation.
 
