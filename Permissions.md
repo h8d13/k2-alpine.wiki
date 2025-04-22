@@ -1,4 +1,4 @@
-# Using `doas`
+# Using `doas` on Alpine
 
 You can use the default `adduser` for specific services. 
 > This is useful for example if you want to give it just access to specific commands/rights. 
@@ -33,3 +33,8 @@ You can open a user shell by right clicking new tab and select `Built-in`.
 ![image](https://github.com/user-attachments/assets/a386499d-5e63-4b64-b12a-2d27422bb4c1)
 
 You can also type `zsh` for a better experience 👍 
+
+# Using `sudo` on Arch
+
+It's pretty much 100% the same on Arch but will be sudo and sudoers file. 
+
