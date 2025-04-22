@@ -30,3 +30,10 @@ I like to do this with minecraft so that you can use f3 menu to see FPS and GPU 
 `pacman -S prismlauncher`
 
 You will need a mojang account. 
+
+## Steam 
+
+Add to launch command `prime-run %command%` 
+Or it will not use the nvidia GPU. 
+
+
