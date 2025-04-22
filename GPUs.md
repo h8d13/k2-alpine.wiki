@@ -35,7 +35,7 @@ To cehck if you did this right you can `echo $XDG_SESSION_TYPE`
 
 The game under wayland might feel smooth for a bit but then will start burning :fire: 
 
-I bet you can't wait to throw that card out the window.
+I bet you can't wait to throw that card out the window and go red team. :red_circle: 
 
 ## AMD
 
