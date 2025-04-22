@@ -36,4 +36,9 @@ You will need a mojang account.
 Add to launch command `prime-run %command%` 
 Or it will not use the nvidia GPU. 
 
+Worse yet if you have a Intel Integrated Graphics Card too, then you'll need to do more things.
+
+First would be to force x11. 
+
+
 
