@@ -44,15 +44,22 @@ menuentry "Arch Linux" {
     initrd /$INITRD_BASENAME
 }
 ```
-> Grub is not just slightly confusing, it's very confusing so `root` is acutally looking for `boot` folder. Also `hd1` is because it starts from 0.
+> Grub is not just slightly confusing, it's very confusing so `root` is acutally looking for `boot` part/folder. Also `hd1` is because it starts from 0.
 Other than that, you can simply point to any Initrd and Vmlinuz and it will boot 👍 
 
 ![image](https://github.com/user-attachments/assets/742ede76-a68c-41c2-abc4-29919237d8a4)
 
-
 To understand grub: 
 `/etc/grub.d/` and `/etc/default/grub`
 The former is for your custom entries, and defaults for settings ⚙️ 
+
+Example settings for multi-boot.
+```
+GRUB_TIMEOUT=10
+GRUB_TIMEOUT_STYLE=menu
+GRUB_DISABLE_OS_PROBER=false
+```
+
 ```
 grub-install --target=i386-pc /dev/sdX   # (no partition number!)
 grub-mkconfig -o /boot/grub/grub.cfg
