@@ -16,5 +16,5 @@ Then use something like `rc-service start sddm (or stop, restart)` or the system
 
 I've included aliases for all of these commands inside of the Alpine install for quicker usage.
 
-You can find your alias file in `/home/$user/.config` add one and then source it `. /home/$user/.config`
+You can find your alias file in `~/.config` add one and then source it `. ~/.config`. 
 
