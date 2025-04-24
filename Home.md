@@ -12,7 +12,7 @@ Some things that will save you time:
 
 Can also always go to a serial console `Ctrl alt f2 (or any fx)`  or `chvt 1` in Konsole works too. 
 
-Then use something like `rc-service start sddm (or stop, restart)` or the systemd equiv `systemctl start sddm (or stop)` 
+Then use something like `restartde` this uses `service sddm restart` internally through aliases.
 
 I've included aliases for all of these commands inside of the Alpine install for quicker usage.
 
