@@ -18,13 +18,6 @@ I've included aliases for all of these commands inside of the Alpine install for
 
 You can find your alias file in `~/.config/aliases` add one and then source it `. ~/.config/aliases`.
 
- 
-![image](https://github.com/user-attachments/assets/bc55f070-f317-4e7a-a91d-508a429bc65d)
 
-This skript is meant to be ran as user and sets darkmode + removes dead icons from taskbar + accent color:
-
-You can switch by right clicking here: Or `su joe`
-
-![435399780-77d64ab3-5f74-47e9-885b-d086a4ca77ee](https://github.com/user-attachments/assets/89051a80-40db-4a56-9c94-9b314e42f358)
 
 
