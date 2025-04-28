@@ -11,8 +11,7 @@ Some things that will save you time:
 **Something KDE frozen?** (Surely not your fault.) 
 
 Can also always go to a serial console `Ctrl alt f2 (or any fx)`  or `chvt 1` in Konsole works too. 
-
-Then use something like `restartde` this uses `service sddm restart` internally through aliases.
+> Then use something like `service elogind restart` or reboot :)
 
 I've included aliases for all of these commands inside of the Alpine install for quicker usage.
 
