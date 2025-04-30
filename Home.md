@@ -17,6 +17,6 @@ I've included aliases for all of these commands inside of the Alpine install for
 
 You can find your alias file in `~/.config/aliases` add one and then source it `. ~/.config/aliases`.
 
-
+Simple linux hack: In dolphin show hidden files same as doing `ll -a`
 
 
