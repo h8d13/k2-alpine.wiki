@@ -16,5 +16,7 @@ In the armbian section of OSes you will find a light version of Neon (again KDE)
 
 
 I like to flash it directly as a live system to either NVMe (using an adapter) or to a USB. 
-Then all I need to do is walk through the base installer and run another k2 script.
+Then all I need to do is walk through the base installer and run another k2 script made specfically for Debian.
+
+
 
