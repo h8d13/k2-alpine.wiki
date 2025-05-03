@@ -15,7 +15,7 @@ You can run alpine for micro-services which would work just as intended. Altho, 
 In the armbian section of OSes you will find a light version of Neon (again KDE) to get as close as the K2 experience :) Most of the logic applies the same, but will not be running on Alpine. 
 
 
-Link to debian script is [here](https://github.com/h8d13/k2-alpine/blob/master/utils/standalone/setup_deb.sh)
+Link to debian script is [here](https://github.com/h8d13/k2-alpine/blob/master/standalone/setup_deb.sh)
 
 I like to flash it directly as a live system to either NVMe (using an adapter) or to a USB. 
 Then all I need to do is walk through the base installer and run another k2 script made specfically for Debian.
