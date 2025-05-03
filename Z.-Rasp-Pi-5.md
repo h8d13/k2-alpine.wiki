@@ -7,6 +7,7 @@
 Press space during launch for Boot Menu and put the USB in the top blue port. 
 
 You can run alpine for micro-services which would work just as intended. Altho, I have found little success with GUI. 
+
 --- 
 
 ## Running KDE on Arm
