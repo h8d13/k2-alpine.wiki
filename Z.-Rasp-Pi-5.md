@@ -4,4 +4,12 @@
 
 ![image](https://github.com/user-attachments/assets/44227afe-1e7b-4260-91ed-557045ee8b1a)
 
-Press escape during launch for Boot Menu and put the USB in the top blue port. 
+Press space during launch for Boot Menu and put the USB in the top blue port. 
+
+--- 
+
+## Running KDE on Arm
+
+In the armbian section of OSes you will find a light version of Neon (again KDE) to get as close as the K2 experience :) Most of the logic applies the same, but will not be running on Alpine. 
+
+
